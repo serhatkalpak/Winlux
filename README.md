@@ -1,25 +1,11 @@
-# Termux VDS (Windows görünümlü Ubuntu + RDP + ngrok)
+# Winlux 3
+Termux üzerinde çalışan, Windows görünümlü Ubuntu masaüstü (RDP).
 
-`install.sh` ve `windows-tema.sh` aynı klasörde olmalı.
+    bash install.sh   # kurulum / güncelleme
+    vds               # başlat
 
-## Gerekenler
-- F-Droid veya GitHub sürümü Termux
-- Yaklaşık 4 GB boş alan
-- ngrok hesabı (TCP tüneli için kart doğrulaması ister)
+RDP: `127.0.0.1:3390`
 
-## Kurulum
-    pkg install -y git
-    git clone https://github.com/KULLANICI/REPO
-    cd REPO
-    bash install.sh
+Kısayollar: Win+E dosyalar, Win+D masaüstü, Ctrl+Shift+Esc görev yöneticisi.
 
-## Başlatma
-    vds
-
-Ekrandaki `tcp://X.tcp.ngrok.io:12345` adresinde `tcp://` sonrasını
-Android'deki RDP uygulamasına (Windows App) yazın.
-
-## Notlar
-- Authtoken ve şifreyi repoya koymayın.
-- Adres her başlatmada değişebilir.
-- Android'de Termux için pil kısıtlamasını kapatın.
+Winlux 4: ilk açılışta kurulum ekranı (Windows / macOS tarzı, 4 duvar kağıdı, açık/koyu tema).
